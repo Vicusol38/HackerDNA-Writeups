@@ -1,5 +1,7 @@
 Scheduled Sabotage Writeup
 
+This is a writeup for the following CTF of HackerDNA : https://hackerdna.com/labs/scheduled-sabotage
+
 We’re given an IP address, so we start with  an nmap scan, to see what services are exposed to the outside world, and what version they run : 
 	nmap -sV 52.212.7.153
 	
